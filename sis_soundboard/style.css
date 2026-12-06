@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121214;
+  color: #e1e1e6;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.stop-btn {
+  background-color: #e54141;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.stop-btn:hover {
+  background-color: #c53030;
+}
+
+.sound-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.sound-card {
+  background-color: #202024;
+  border: 2px solid #29292e;
+  border-radius: 8px;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.1s, border-color 0.2s, background-color 0.2s;
+  user-select: none;
+}
+
+.sound-card:hover {
+  border-color: #8257e5;
+  background-color: #29292e;
+}
+
+.sound-card:active {
+  transform: scale(0.96);
+}
+
+.sound-card.playing {
+  border-color: #04d361;
+  box-shadow: 0 0 12px rgba(4, 211, 97, 0.3);
+}
+
+.sound-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.sound-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+}
